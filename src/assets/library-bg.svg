@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3ece2" />
+      <stop offset="50%" stop-color="#e9dfd0" />
+      <stop offset="100%" stop-color="#ded1be" />
+    </linearGradient>
+    <radialGradient id="lamp1" cx="25%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#fff8eb" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#fff8eb" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lamp2" cx="78%" cy="35%" r="40%">
+      <stop offset="0%" stop-color="#fdecc8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#fdecc8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="960" fill="url(#wall)" />
+  <rect width="1440" height="960" fill="url(#lamp1)" />
+  <rect width="1440" height="960" fill="url(#lamp2)" />
+  <!-- Estantería superior -->
+  <rect x="0" y="210" width="1440" height="22" fill="#b7926b" opacity="0.55" />
+  <rect x="60" y="95" width="44" height="115" rx="4" fill="#b85b35" opacity="0.45" />
+  <rect x="112" y="110" width="38" height="100" rx="4" fill="#3a6b7c" opacity="0.45" />
+  <rect x="158" y="88" width="52" height="122" rx="4" fill="#c98a3c" opacity="0.45" />
+  <rect x="218" y="115" width="40" height="95" rx="4" fill="#5e7f5a" opacity="0.45" />
+  <rect x="266" y="98" width="46" height="112" rx="4" fill="#8b4d3b" opacity="0.45" />
+  <rect x="350" y="102" width="48" height="108" rx="4" fill="#3d6175" opacity="0.4" />
+  <rect x="406" y="118" width="36" height="92" rx="4" fill="#d97736" opacity="0.4" />
+  <rect x="450" y="90" width="54" height="120" rx="4" fill="#705848" opacity="0.4" />
+  <rect x="920" y="96" width="50" height="114" rx="4" fill="#c2632d" opacity="0.42" />
+  <rect x="978" y="112" width="42" height="98" rx="4" fill="#35687a" opacity="0.42" />
+  <rect x="1028" y="85" width="48" height="125" rx="4" fill="#9a6b42" opacity="0.42" />
+  <rect x="1084" y="106" width="40" height="104" rx="4" fill="#6d8763" opacity="0.42" />
+  <rect x="1132" y="94" width="54" height="116" rx="4" fill="#c9893d" opacity="0.42" />
+  <rect x="1220" y="100" width="46" height="110" rx="4" fill="#466e7d" opacity="0.42" />
+  <rect x="1274" y="116" width="42" height="94" rx="4" fill="#b45a36" opacity="0.42" />
+  <rect x="1324" y="92" width="52" height="118" rx="4" fill="#7c5d46" opacity="0.42" />
+  <!-- Estantería media -->
+  <rect x="0" y="485" width="1440" height="24" fill="#a8805a" opacity="0.5" />
+  <rect x="45" y="365" width="50" height="120" rx="4" fill="#396678" opacity="0.4" />
+  <rect x="102" y="382" width="44" height="103" rx="4" fill="#cf7938" opacity="0.4" />
+  <rect x="154" y="355" width="48" height="130" rx="4" fill="#7b533e" opacity="0.4" />
+  <rect x="210" y="376" width="38" height="109" rx="4" fill="#5e7f5a" opacity="0.4" />
+  <rect x="1080" y="368" width="52" height="117" rx="4" fill="#b85b35" opacity="0.4" />
+  <rect x="1140" y="385" width="40" height="100" rx="4" fill="#3b6878" opacity="0.4" />
+  <rect x="1188" y="358" width="50" height="127" rx="4" fill="#c78a3b" opacity="0.4" />
+  <rect x="1246" y="372" width="44" height="113" rx="4" fill="#6b5142" opacity="0.4" />
+  <rect x="1298" y="362" width="56" height="123" rx="4" fill="#467080" opacity="0.4" />
+  <!-- Estantería inferior -->
+  <rect x="0" y="760" width="1440" height="26" fill="#9f7852" opacity="0.5" />
+  <rect x="70" y="640" width="54" height="120" rx="4" fill="#c2632d" opacity="0.38" />
+  <rect x="132" y="655" width="42" height="105" rx="4" fill="#3e697a" opacity="0.38" />
+  <rect x="182" y="632" width="48" height="128" rx="4" fill="#8b6043" opacity="0.38" />
+  <rect x="1150" y="638" width="52" height="122" rx="4" fill="#3a6778" opacity="0.38" />
+  <rect x="1210" y="652" width="44" height="108" rx="4" fill="#cc7b3b" opacity="0.38" />
+  <rect x="1262" y="635" width="50" height="125" rx="4" fill="#6b845e" opacity="0.38" />
+</svg>
