@@ -1,7 +1,7 @@
 import { BookMarked, CheckCircle2, Clock } from 'lucide-react'
 import { useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router'
 import { BookCard } from '../components/BookCard.jsx'
 import { BookDetailModal } from '../components/BookDetailModal.jsx'
 import { GenreFilter } from '../components/GenreFilter.jsx'

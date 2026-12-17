@@ -1,5 +1,5 @@
 import { Provider } from 'react-redux'
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router'
 import { Layout } from './components/Layout.jsx'
 import { CatalogPage } from './pages/CatalogPage.jsx'
 import { UsersLoansPage } from './pages/UsersLoansPage.jsx'

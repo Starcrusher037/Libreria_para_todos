@@ -28,7 +28,7 @@ El crecimiento de la colección y del número de lectores de la biblioteca *"Lec
 - **HTML5, CSS3 y JavaScript (ES Modules)**
 - **React 19** (`react`, `react-dom`) y **Vite 8**
 - **Tailwind CSS v4** (`@tailwindcss/vite`, `tailwindcss`)
-- **React Router DOM v7** (`BrowserRouter`, rutas `/` y `/usuarios`, con redirección de rutas desconocidas a `/`)
+- **React Router v7** (`BrowserRouter`, rutas `/` y `/usuarios`, con redirección de rutas desconocidas a `/`)
 - **Redux Toolkit & React Redux** (`catalogSlice` y `loansSlice` para estado global, thunks asíncronos y selectores memoizados)
 - **Lucide React** para iconografía
 
